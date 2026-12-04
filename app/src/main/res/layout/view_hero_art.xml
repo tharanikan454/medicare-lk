@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.motion.widget.MotionLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="122dp" android:layout_height="122dp"
+    android:importantForAccessibility="no" app:layoutDescription="@xml/hero_motion">
+    <ImageView android:id="@+id/hero_art" android:layout_width="0dp" android:layout_height="0dp"
+        android:importantForAccessibility="no" android:scaleType="fitCenter" android:src="@drawable/medicare_hero"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.motion.widget.MotionLayout>

@@ -1,0 +1,8 @@
+<resources>
+<color name="royal">#6339B8</color><color name="soft_purple">#9670DF</color><color name="lavender">#F2ECFC</color>
+<color name="canvas">#FAF8FD</color><color name="white">#FFFFFF</color><color name="ink">#261B40</color>
+<color name="muted">#6B647C</color><color name="line">#E5DDF2</color><color name="success">#15803D</color>
+<color name="error">#DC2626</color><color name="warning">#F59E0B</color><color name="info">#2563EB</color>
+<color name="success_bg">#EAF6EF</color><color name="error_bg">#FBEFF3</color><color name="selected">#EEE5FC</color>
+<color name="deep_royal">#472488</color><color name="fade">#DCCDFA</color>
+</resources>

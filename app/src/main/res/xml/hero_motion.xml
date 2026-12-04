@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Transition app:constraintSetStart="@+id/hero_initial" app:constraintSetEnd="@+id/hero_visible" app:duration="270" />
+    <ConstraintSet android:id="@id/hero_initial">
+        <Constraint android:id="@id/hero_art" android:layout_width="0dp" android:layout_height="0dp"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" app:layout_constraintBottom_toBottomOf="parent"
+            android:alpha="0.74" android:scaleX="0.91" android:scaleY="0.91" />
+    </ConstraintSet>
+    <ConstraintSet android:id="@id/hero_visible">
+        <Constraint android:id="@id/hero_art" android:layout_width="0dp" android:layout_height="0dp"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" app:layout_constraintBottom_toBottomOf="parent"
+            android:alpha="1" android:scaleX="1" android:scaleY="1" />
+    </ConstraintSet>
+</MotionScene>

@@ -1,0 +1,14 @@
+<resources>
+    <style name="Widget.MediCare.NavigationIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:width">48dp</item>
+        <item name="android:height">29dp</item>
+        <item name="android:color">@color/selected</item>
+    </style>
+    <style name="TextAppearance.MediCare.Navigation" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="TextAppearance.MediCare.NavigationActive" parent="TextAppearance.MediCare.Navigation">
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

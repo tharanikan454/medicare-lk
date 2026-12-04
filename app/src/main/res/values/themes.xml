@@ -1,0 +1,12 @@
+<resources>
+<style name="Theme.MediCare" parent="Theme.Material3.Light.NoActionBar">
+    <item name="colorPrimary">@color/royal</item><item name="colorOnPrimary">@color/white</item>
+    <item name="colorPrimaryContainer">@color/selected</item><item name="colorOnPrimaryContainer">@color/deep_royal</item>
+    <item name="colorSecondary">@color/royal</item><item name="colorSurface">@color/canvas</item>
+    <item name="colorOnSurface">@color/ink</item><item name="colorSurfaceVariant">@color/lavender</item>
+    <item name="colorOnSurfaceVariant">@color/muted</item><item name="colorOutline">@color/muted</item>
+    <item name="colorError">@color/error</item><item name="android:fontFamily">sans</item>
+    <item name="android:windowBackground">@color/canvas</item><item name="android:windowLightStatusBar">true</item>
+    
+</style>
+</resources>

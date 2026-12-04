@@ -1,0 +1,9 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="7dp" android:bottom="7dp" android:left="7dp" android:right="7dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/lavender"/>
+        </shape>
+    </item>
+    <item android:top="13dp" android:bottom="13dp" android:left="13dp" android:right="13dp"
+        android:drawable="@drawable/medicare_mark"/>
+</layer-list>
